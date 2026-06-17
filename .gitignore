@@ -1,0 +1,10 @@
+# Altium history and backups
+History/
+__Preview/
+
+# Log files and compilation outputs
+*.log
+*.Annotation
+
+# Project outputs (Gerbers, BOMs, assembly drawings)
+Project Outputs*/
